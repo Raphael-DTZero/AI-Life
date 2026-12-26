@@ -1,0 +1,25 @@
+{
+  "name": "聖誕老人開OT",
+  "short_name": "聖誕老人開OT",
+  "description": "Santa's Overtime · サンタ残業中",
+  "lang": "zh-HK",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#3a1f3d",
+  "theme_color": "#3a1f3d",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

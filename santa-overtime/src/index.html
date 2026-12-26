@@ -67,6 +67,8 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
   <h1 class="big" id="o1"></h1><p id="o2"></p><div class="how" id="o3"></div><button class="go big" id="again"></button>
 </div></section>
 
+<script>/* no3d: say so if the game cannot start in this browser */
+addEventListener('error',()=>{const b=document.getElementById('start'),t=document.getElementById('tip');if(b.disabled){b.hidden=true;t.hidden=false;t.style.whiteSpace='pre-line';t.textContent='呢個瀏覽器行唔到 3D 畫面，請用 Safari 或者 Chrome 打開。\nThis browser can’t show 3D. Please open the page in Safari or Chrome.\nこのブラウザでは3Dを表示できません。Safari か Chrome で開いてください。'}})</script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 <script type="module">
 import * as THREE from 'three';

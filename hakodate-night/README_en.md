@@ -23,13 +23,17 @@ The positions and colours of the 20,268 lights in the night view were measured f
 
 Follow the orange light. If you get cold, pick up hand warmers or find a hot drink machine. Mind the ice.
 
+After a check-in, tap the real photo to enlarge it. "See the photos" on the title screen has all ten: pinch or scroll to zoom, and download any you like.
+
 For a steady-hand test, try the Photo challenge on the title screen.
 
 ## Play offline
 
 - **iPhone, iPad**: open the link in Safari, tap Share, choose "Add to Home Screen", then open it from the Home Screen once while online.
 - **Android**: open the link in Chrome, choose "Add to Home screen" or "Install app" in the menu, then open it once while online.
-- **Computer**: download [index.html](index.html) and double-click it.
+- **Computer**: download [index.html](index.html) and double-click it. To see the large photos offline too, keep the [photos](photos/) folder beside it.
+
+Large photos load only when you open them. Offline, any you haven't opened yet show as the small version.
 
 ## What is real
 

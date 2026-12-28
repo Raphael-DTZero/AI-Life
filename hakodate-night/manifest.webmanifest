@@ -1,0 +1,25 @@
+{
+  "name": "凍到震函館夜景",
+  "short_name": "函館夜景",
+  "description": "由 JR 函館站行到函館山頂，一站一站打卡睇百萬夜景。A winter walk to the Hakodate night view · 函館の夜景まで歩く旅",
+  "lang": "zh-HK",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#070b14",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "hakodate-night",
+  "version": "0.2.2",
+  "private": true,
+  "description": "凍到震函館夜景 / Shivering: Hakodate by Night / 震える夜景",
+  "license": "CC-BY-4.0",
+  "scripts": { "build": "python build.py hakodate-night.html" },
+  "dependencies": { "esbuild": "^0.28.2", "three": "0.160.0" }
+}
